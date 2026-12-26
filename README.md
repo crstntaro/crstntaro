@@ -14,15 +14,20 @@
 
 ### `> 01. STATUS` // 自己紹介
 
-```text
-+----------------------------------------------------------+
-| NAME   : Cristian Gannaban (Taro / タロ)                 |
-| ROLE   : Web & Software Developer                        |
-| FOCUS  : Business Websites, Booking & POS/Inventory Apps |
-| CLOUD  : AWS (S3, RDS, DynamoDB), Git, Cloudways         |
-| QUEST  : Turning real-world workflows into clean web apps|
-+----------------------------------------------------------+
-```
+<table width="100%">
+  <tr>
+    <td>
+      <br />
+      &nbsp;&nbsp;<b>NAME</b>&nbsp;&nbsp;&nbsp;&nbsp;: Cristian Gannaban (Taro / タロ)<br />
+      &nbsp;&nbsp;<b>ROLE</b>&nbsp;&nbsp;&nbsp;&nbsp;: Web &amp; Software Developer<br />
+      &nbsp;&nbsp;<b>FOCUS</b>&nbsp;&nbsp;: Business Websites, Booking &amp; POS/Inventory Apps<br />
+      &nbsp;&nbsp;<b>CLOUD</b>&nbsp;&nbsp;: AWS (S3, RDS, DynamoDB), Git, Cloudways<br />
+      &nbsp;&nbsp;<b>QUEST</b>&nbsp;&nbsp;: Turning real-world workflows into clean web apps<br />
+      <br />
+    </td>
+  </tr>
+</table>-----------------------------------------------------+
+
 <p align="center">
-  <img src="https://img.shields.io/badge/<3-READY TO WORK-9ECE6A?style=for-the-badge&logo=target&logoColor=white&labelColor=1A1B26" />
+  <img src="https://img.shields.io/badge/<3-READY TO WORK-9ECE6A?style=for-the-badge&logo=gamepad&logoColor=white&labelColor=1A1B26" />
 </p>
