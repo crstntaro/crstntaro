@@ -21,7 +21,7 @@ I’m **Cristian Gannaban**, also known as **Taro**. I bring a designer’s eye,
 
 I care about thoughtful interfaces, clear workflows, and the details that make an experience feel effortless. Working with me starts with a direct conversation: bring your idea, and we’ll find a clear direction together.
 
-## 制作実績 · Selected work
+Selected work
 
 ### [Nippon Hasha Survey ↗](https://survey.nipponhasha.com/)
 
@@ -37,7 +37,7 @@ A local-first expense tracker for quick logging, monthly budgets, and clearer sp
 
 [See more projects, screen previews, and case studies →](https://crstntaro.github.io/Portfolio/#plain-work)
 
-## 技術 · Toolkit
+Toolkit
 
 | Area | Tools I work with |
 | --- | --- |
@@ -45,10 +45,10 @@ A local-first expense tracker for quick logging, monthly budgets, and clearer sp
 | Application logic & data | Java, SQL, REST APIs, Python, R |
 | Cloud & delivery | AWS S3, RDS, DynamoDB, Cloudways, Git |
 
-## お問い合わせ · Let’s talk
+Let’s talk
 
 Have a project in mind or a development opportunity to share? [Send me a message](https://crstntaro.github.io/Portfolio/#plain-contact), or reach me at **[cristian.gannaban24@gmail.com](mailto:cristian.gannaban24@gmail.com)**.
 
 ---
 
-<p align="center"><sub>心を込めて · Curiosity. Clear thinking. Care in the details.</sub></p>
+<p align="center"><sub>GANNABAN 2027</sub></p>
