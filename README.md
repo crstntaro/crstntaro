@@ -24,7 +24,5 @@
 +----------------------------------------------------------+
 ```
 <p align="center">
-  <img src="https://img.shields.io/badge/X-READY-7AA2F7?style=for-the-badge&logo=gamepad&logoColor=white&labelColor=1A1B26" />
-  <img src="https://img.shields.io/badge/X-TO-BB9AF7?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=1A1B26" />
-  <img src="https://img.shields.io/badge/X-WORK%2C_PH-9ECE6A?style=for-the-badge&logo=target&logoColor=white&labelColor=1A1B26" />
+  <img src="https://img.shields.io/badge/<3-READY TO WORK-9ECE6A?style=for-the-badge&logo=target&logoColor=white&labelColor=1A1B26" />
 </p>
