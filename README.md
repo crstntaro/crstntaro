@@ -4,12 +4,10 @@
 
 > 01. PLAYER PROFILE // 自己紹介
 
-+-----------------------------------------------------------------------------------+
-| PLAYER : Cristian Gannaban (Taro / タロ)                                          |
-| CLASS  : Full-Stack Web & Software Developer                                      |
-| ORIGIN : Manila, Philippines                                                      |
-| QUEST  : Building booking engines, POS/inventory systems, and web apps            |
-+-----------------------------------------------------------------------------------+
+PLAYER : Cristian Gannaban (Taro / タロ)
+CLASS  : Full-Stack Web & Software Developer
+ORIGIN : Manila, Philippines
+QUEST  : Building booking engines, POS/inventory systems, and web apps
 
 Full-stack web and software developer focused on custom booking systems, POS and inventory apps, business websites, and interactive tools.
 
