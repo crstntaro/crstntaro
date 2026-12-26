@@ -16,13 +16,13 @@
 ### `> 01. STATUS` // 自己紹介
 
 ```text
-+----------------------------------------------------------+
-| NAME   : Cristian Gannaban (Taro / タロ)                 |
-| ROLE   : Web & Software Developer                        |
-| FOCUS  : Business Websites, Booking & POS/Inventory Apps |
-| CLOUD  : AWS (S3, RDS, DynamoDB), Git, Cloudways         |
-| QUEST  : Turning real-world workflows into clean web apps|
-+----------------------------------------------------------+
-> 02. INVENTORY // 使用技術
-> 03. PLAYER STATS // 統計
-> 04. SAVE POINTS // リンク
+
+NAME   : Cristian Gannaban (Taro / タロ)
+ROLE   : Web & Software Developer
+FOCUS  : Business Websites, Booking & POS/Inventory Apps
+CLOUD  : AWS (S3, RDS, DynamoDB), Git, Cloudways
+QUEST  : Turning real-world workflows into clean web apps
+```
+### `> > 02. INVENTORY // 使用技術
+### `> > 03. PLAYER STATS // 統計
+### `> > 04. SAVE POINTS // リンク
