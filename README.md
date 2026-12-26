@@ -1,4 +1,4 @@
-<p align="center"><img src="./banner.png.jpeg" alt="8-bit Tokyo Banner" width="100%" /></p>
+<p align="center"><img src="./banner.png.jpeg" alt="8-bit Tokyo Banner" width="50%" /></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&pause=1000&color=F7768E&center=true&vCenter=true&width=650&height=50&lines=PLAYER+1%3A+CRSTNTARO+(%E3%82%BF%E3%83%AD);WEB+%26+SOFTWARE+DEVELOPER;BUILDING+APPS+%26+SYSTEMS" alt="Typing SVG" />
@@ -26,7 +26,9 @@
       <br />
     </td>
   </tr>
-</table>-----------------------------------------------------+
+</table>
+
+---
 
 <p align="center">
   <img src="https://img.shields.io/badge/<3-READY TO WORK-9ECE6A?style=for-the-badge&logo=gamepad&logoColor=white&labelColor=1A1B26" />
