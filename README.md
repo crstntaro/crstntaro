@@ -1,81 +1,46 @@
-<!-- 
-  CRSTNTARO PROFILE README
-  Arcade / Pixel-art themed
-  Upload these assets to the root of this repo (or /assets/):
-  - banner.png          (the big header scene)
-  - taropos.png         (project card thumbnail)
-  - bookifi.png         (project card thumbnail)
---> <p align="center">
-  <img src="./banner.png" alt="CRSTNTARO - Cristian Gannaban" width="100%" />
-</p> <p align="center">
-  <a href="https://crstntaro.github.io/Portfolio">
-    <img src="https://img.shields.io/badge/crstntaro.github.io-1A1B26?style=for-the-badge&logo=githubpages&logoColor=7AA2F7" />
-  </a>
-  <a href="https://github.com/crstntaro">
-    <img src="https://img.shields.io/badge/GitHub-1A1B26?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:cristian.gannaban24@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1A1B26?style=for-the-badge&logo=gmail&logoColor=F7768E" />
-  </a>
-</p> <br>
+<p align="center"> <img src="./banner.png" alt="Cristian Gannaban — 8-Bit Japanese Arcade Banner" width="100%" /> </p>
+
+<p align="center"> <a href="https://crstntaro.github.io/Portfolio" target="_blank"> <img src="https://img.shields.io/badge/crstntaro.github.io-1A1B26?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7" alt="Portfolio" /> </a> <a href="https://github.com/crstntaro" target="_blank"> <img src="https://img.shields.io/badge/GitHub-1A1B26?style=for-the-badge&logo=github&logoColor=C0CAF5" alt="GitHub" /> </a> <a href="mailto:cristian@example.com"> <img src="https://img.shields.io/badge/Email-1A1B26?style=for-the-badge&logo=gmail&logoColor=F7768E" alt="Email" /> </a> </p>
+
 > 01. PLAYER PROFILE // 自己紹介
-I am Cristian Gannaban (Taro / タロ), a full-stack software and web developer from Manila, Philippines.
-Building custom booking systems, POS/inventory apps, business web solutions, and interactive tools.
-<br>
-> 02. INVENTORY // スキル・技術
+
++-----------------------------------------------------------------------------------+
+| PLAYER : Cristian Gannaban (Taro / タロ)                                          |
+| CLASS  : Full-Stack Web & Software Developer                                      |
+| ORIGIN : Manila, Philippines                                                      |
+| QUEST  : Building booking engines, POS/inventory systems, and web apps            |
++-----------------------------------------------------------------------------------+
+
+Full-stack web and software developer focused on custom booking systems, POS and inventory apps, business websites, and interactive tools.
+
+> 02. INVENTORY // 使用技術
+
+Category
+
+Tech Stack
+
 Languages
-HTML CSS JavaScript TypeScript Python Java MySQL Shell
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,py,java,mysql,bash&theme=dark" height="34" />
 
 Frontend
-React Node.js Tailwind CSS Bootstrap Vite
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,tailwind,bootstrap,vite&theme=dark" height="34" />
 
 Backend & Cloud
-AWS Express Git Linux Docker Cloudways
+
+<img src="https://skillicons.dev/icons?i=aws,express,git,linux,docker&theme=dark" height="34" />   
 
 Tools
-VS Code Figma GitHub Postman npm
 
-<br>
+<img src="https://skillicons.dev/icons?i=vscode,figma,github,postman,npm&theme=dark" height="34" />
+
 > 03. QUEST LOG & ACHIEVEMENTS // 実績
-<table>
-  <tr>
-    <td width="50%" valign="top">
-CRSTNTARO STATS
 
-Stat	Value
-💚 Commits	1,420+
-🔀 PRs Merged	152
-⭐ Quest Rank	S-Tier
-⚡ Code Power	9,800 XP
-</td>
-<td width="50%" valign="top">
-MOST USED LANGUAGES
+<p align="center"> <img height="175" src="https://github-readme-stats.vercel.app/api?username=crstntaro&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1A1B26&title_color=7DCFFF&icon_color=7AA2F7&text_color=A9B1D6&custom_title=CRSTNTARO+STATS" alt="GitHub Stats" /> <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crstntaro&layout=compact&theme=tokyonight&hide_border=true&bg_color=1A1B26&title_color=7DCFFF&text_color=A9B1D6&custom_title=MOST+USED+LANGUAGES" alt="Most Used Languages" /> </p>
 
-JavaScript  ████████████████████  42%
-Python      ██████████████        28%
-Java        █████████             18%
-TypeScript  ██████                12%
-</td>
-  </tr>
-</table> <br>
-OPEN SOURCE / PROJECTS
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="./taropos.png" alt="TaroPOS" width="100%" style="border-radius: 8px;" />
-      <br>
-      <strong>TaroPOS</strong><br>
-      <sub>Custom point-of-sale & inventory system for local businesses.</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="./bookifi.png" alt="BookiFi" width="100%" style="border-radius: 8px;" />
-      <br>
-      <strong>BookiFi</strong><br>
-      <sub>Full-stack client scheduling and appointment engine.</sub>
-    </td>
-  </tr>
-</table> <br> <p align="center">
-  <img src="https://img.shields.io/badge/PRESS_START_TO_COLLABORATE-1A1B26?style=for-the-badge&logo=gamepad&logoColor=7AA2F7&labelColor=1A1B26" alt="PRESS START TO COLLABORATE // ゲームスタート" />
-</p> <p align="center">
-  <sub>ゲームスタート ✦ Let's build something great together</sub>
-</p>
+> 04. OPEN SOURCE & PROJECTS // プロジェクト
+
+<table width="100%"> <tr> <td width="50%" valign="top"> <a href="https://github.com/crstntaro"> <img src="./taropos.png" alt="TaroPOS" width="100%" /> </a> <br /><br /> <a href="https://github.com/crstntaro"><b>TaroPOS</b></a> — <i>Point-of-Sale & Inventory System</i> <br /> Custom POS and inventory platform for retail and local businesses with sales tracking and stock alerts. </td> <td width="50%" valign="top"> <a href="https://github.com/crstntaro"> <img src="./bookifi.png" alt="BookiFi" width="100%" /> </a> <br /><br /> <a href="https://github.com/crstntaro"><b>BookiFi</b></a> — <i>Appointment & Booking Engine</i> <br /> Full-stack scheduling and booking engine with client reminders, availability grids, and staff slots. </td> </tr> </table>
+
+<p align="center"> <b>PRESS START TO COLLABORATE // ゲームスタート</b> </p>
