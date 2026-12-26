@@ -1,35 +1,54 @@
-<p align="center"><img src="./banner.png.jpeg" alt="8-bit Tokyo Banner" width="50%" /></p>
+<a href="https://crstntaro.github.io/Portfolio/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/profile-banner-mobile.svg">
+    <img src="./assets/profile-banner.svg" width="100%" alt="Cristian Gannaban — an ink sky, red moon, and cherry blossoms">
+  </picture>
+</a>
+
+<p align="center"><strong>Freelance Web &amp; Software Developer</strong><br>Manila, Philippines · Taro / タロ</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&pause=1000&color=F7768E&center=true&vCenter=true&width=650&height=50&lines=PLAYER+1%3A+CRSTNTARO+(%E3%82%BF%E3%83%AD);WEB+%26+SOFTWARE+DEVELOPER;BUILDING+APPS+%26+SYSTEMS" alt="Typing SVG" />
+  <a href="https://crstntaro.github.io/Portfolio/"><strong>Explore my portfolio ↗</strong></a>
+  &nbsp; · &nbsp;
+  <a href="mailto:cristian.gannaban24@gmail.com">Email</a>
+  &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/crstntaro">LinkedIn</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/LVL-FULL_STACK-7AA2F7?style=for-the-badge&logo=gamepad&logoColor=white&labelColor=1A1B26" />
-  <img src="https://img.shields.io/badge/CLASS-DEVELOPER-BB9AF7?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=1A1B26" />
-  <img src="https://img.shields.io/badge/SERVER-MANILA%2C_PH-9ECE6A?style=for-the-badge&logo=target&logoColor=white&labelColor=1A1B26" />
-</p>
+## 自己紹介 · About
+
+I’m **Cristian Gannaban**, also known as **Taro**. I bring a designer’s eye, a developer’s curiosity, and a practical approach to turning ideas into useful software.
+
+I care about thoughtful interfaces, clear workflows, and the details that make an experience feel effortless. Working with me starts with a direct conversation: bring your idea, and we’ll find a clear direction together.
+
+## 制作実績 · Selected work
+
+### [Nippon Hasha Survey ↗](https://survey.nipponhasha.com/)
+
+A restaurant feedback app that starts with a receipt number, connects sign-in, and stores responses in SQL.
+
+`JavaScript` · `SQL` · `Authentication`
+
+### [Where’d It Go? ↗](https://crstntaro.github.io/WD_GO_LazyExpenses/)
+
+A local-first expense tracker for quick logging, monthly budgets, and clearer spending patterns—with tools to catch up on missed purchases.
+
+`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `PWA`
+
+[See more projects, screen previews, and case studies →](https://crstntaro.github.io/Portfolio/#plain-work)
+
+## 技術 · Toolkit
+
+| Area | Tools I work with |
+| --- | --- |
+| Interfaces | HTML, CSS, JavaScript, TypeScript, React, Next.js |
+| Application logic & data | Java, SQL, REST APIs, Python, R |
+| Cloud & delivery | AWS S3, RDS, DynamoDB, Cloudways, Git |
+
+## お問い合わせ · Let’s talk
+
+Have a project in mind or a development opportunity to share? [Send me a message](https://crstntaro.github.io/Portfolio/#plain-contact), or reach me at **[cristian.gannaban24@gmail.com](mailto:cristian.gannaban24@gmail.com)**.
 
 ---
 
-### `> 01. STATUS` // 自己紹介
-
-<table width="100%">
-  <tr>
-    <td>
-      <br />
-      &nbsp;&nbsp;<b>NAME</b>&nbsp;&nbsp;&nbsp;&nbsp;: Cristian Gannaban (Taro / タロ)<br />
-      &nbsp;&nbsp;<b>ROLE</b>&nbsp;&nbsp;&nbsp;&nbsp;: Web &amp; Software Developer<br />
-      &nbsp;&nbsp;<b>FOCUS</b>&nbsp;&nbsp;: Business Websites, Booking &amp; POS/Inventory Apps<br />
-      &nbsp;&nbsp;<b>CLOUD</b>&nbsp;&nbsp;: AWS (S3, RDS, DynamoDB), Git, Cloudways<br />
-      &nbsp;&nbsp;<b>QUEST</b>&nbsp;&nbsp;: Turning real-world workflows into clean web apps<br />
-      <br />
-    </td>
-  </tr>
-</table>
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/<3-READY TO WORK-9ECE6A?style=for-the-badge&logo=gamepad&logoColor=white&labelColor=1A1B26" />
-</p>
+<p align="center"><sub>心を込めて · Curiosity. Clear thinking. Care in the details.</sub></p>

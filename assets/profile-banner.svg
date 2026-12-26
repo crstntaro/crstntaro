@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="profile-title profile-description">
+  <title id="profile-title">Cristian Gannaban — Taro</title>
+  <desc id="profile-description">Cream lettering on an ink background, a vermilion moon, and a lush pink cherry-blossom branch. A red craftsman seal echoes Cristian’s Japanese-inspired portfolio.</desc>
+  <defs>
+    <clipPath id="banner-frame"><rect width="1280" height="420" rx="18"/></clipPath>
+    <linearGradient id="ink" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#211c19"/><stop offset=".52" stop-color="#171419"/><stop offset="1" stop-color="#322029"/></linearGradient>
+    <radialGradient id="moonlight"><stop stop-color="#9c4657" stop-opacity=".27"/><stop offset="1" stop-color="#9c4657" stop-opacity="0"/></radialGradient>
+    <g id="flower"><g transform="rotate(0)"><path d="M0-2C-8-5-9-13-3-14L0-11 3-14C9-13 8-5 0-2Z"/></g><g transform="rotate(72)"><path d="M0-2C-8-5-9-13-3-14L0-11 3-14C9-13 8-5 0-2Z"/></g><g transform="rotate(144)"><path d="M0-2C-8-5-9-13-3-14L0-11 3-14C9-13 8-5 0-2Z"/></g><g transform="rotate(216)"><path d="M0-2C-8-5-9-13-3-14L0-11 3-14C9-13 8-5 0-2Z"/></g><g transform="rotate(288)"><path d="M0-2C-8-5-9-13-3-14L0-11 3-14C9-13 8-5 0-2Z"/></g><circle r="2.3" fill="#a65e76"/><g fill="#f4d9bd"><circle cx="-3" cy="-3" r=".65"/><circle cx="3" cy="-2" r=".65"/><circle cx="2" cy="3" r=".65"/><circle cx="-2.5" cy="3" r=".65"/><circle cy="-4" r=".65"/></g></g>
+    <g id="cluster"><use href="#flower" transform="translate(-21 -7) scale(.88) rotate(-17)"/><use href="#flower" transform="translate(-4 -17) scale(1.04) rotate(12)"/><use href="#flower" transform="translate(16 -9) scale(.95) rotate(-25)"/><use href="#flower" transform="translate(28 10) scale(.75) rotate(20)"/><use href="#flower" transform="translate(6 12) scale(1.08) rotate(-6)"/><use href="#flower" transform="translate(-16 16) scale(.86) rotate(28)"/><use href="#flower" transform="translate(-1 1) scale(.72) rotate(8)"/></g>
+    <g id="sakura-scene">
+      <ellipse cx="1030" cy="189" rx="287" ry="255" fill="url(#moonlight)"/>
+      <circle cx="1019" cy="186" r="151" fill="#984d40"/>
+      <circle cx="1019" cy="186" r="150.5" fill="none" stroke="#dc987c" stroke-opacity=".2"/>
+      <g fill="#723a39" opacity=".25">
+        <path d="M905 113C926 76 947 60 985 49 980 80 954 91 959 112 968 143 936 154 905 143Z"/>
+        <path d="M1030 40C1081 44 1128 76 1154 121 1129 119 1120 104 1106 105 1074 110 1055 88 1030 40Z"/>
+        <path d="M947 221C972 205 1000 214 1003 242 1004 269 1025 276 1033 307 1001 320 975 301 962 286 949 271 932 247 947 221Z"/>
+        <circle cx="1051" cy="156" r="27"/><circle cx="1097" cy="249" r="38"/>
+      </g>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1280 456C1255 364 1199 289 1133 226 1093 189 1050 143 983 113" stroke="#533a38" stroke-width="36"/>
+        <path d="M1258 418C1231 338 1190 284 1130 225 1090 186 1049 147 986 117" stroke="#826058" stroke-width="4" opacity=".6"/>
+        <path d="M1214 321C1150 290 1091 245 1022 240 977 236 952 207 920 188" stroke="#533a38" stroke-width="15"/>
+        <path d="M1131 228C1174 169 1196 109 1268 61" stroke="#533a38" stroke-width="17"/>
+        <path d="M1106 199C1102 134 1089 79 1045 45" stroke="#533a38" stroke-width="12"/>
+        <path d="M1169 170C1207 170 1249 186 1294 214M1198 119C1200 82 1219 55 1243 26M1087 106C1119 89 1142 64 1153 32M1049 147C1012 166 995 179 962 180M1065 158C1030 130 1013 102 1008 77" stroke="#533a38" stroke-width="6"/>
+      </g>
+      <use href="#cluster" transform="translate(1050 50) rotate(-14) scale(0.9)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1110 39) rotate(-7) scale(1.05)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1172 57) rotate(0) scale(1.1)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1238 45) rotate(7) scale(1.15)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1289 63) rotate(14) scale(1.15)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1005 91) rotate(-14) scale(0.75)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1078 97) rotate(-7) scale(1.1)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1150 108) rotate(0) scale(1.05)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1223 108) rotate(7) scale(1.15)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1280 129) rotate(14) scale(1.15)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(970 137) rotate(-14) scale(0.6)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1030 153) rotate(-7) scale(0.85)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1105 158) rotate(0) scale(1.12)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1175 167) rotate(7) scale(1.05)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1244 185) rotate(14) scale(1.15)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1296 200) rotate(-14) scale(1.15)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1023 211) rotate(-7) scale(0.7)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1090 220) rotate(0) scale(0.9)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1150 229) rotate(7) scale(0.9)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1220 254) rotate(14) scale(1.03)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1280 274) rotate(-14) scale(1.1)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1100 274) rotate(-7) scale(0.6)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1183 297) rotate(0) scale(0.75)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1250 320) rotate(7) scale(0.6)" fill="#cf92a7"/>
+    </g>
+  </defs>
+  <g clip-path="url(#banner-frame)">
+    <rect width="1280" height="420" fill="url(#ink)"/>
+    <path d="M-90 383C180 352 367 419 638 367S1034 377 1340 344" fill="none" stroke="#d2a88a" stroke-opacity=".035" stroke-width="46"/>
+    <use href="#sakura-scene"/>
+    <g transform="translate(58 42) scale(.88)"><g transform="rotate(-7 32 32)">
+      <rect x="6" y="6" width="52" height="52" rx="3" fill="#984d40" stroke="#b45a49" stroke-width="2"/>
+      <rect x="9" y="9" width="46" height="46" rx="1" fill="none" stroke="#f3c6a7" stroke-width="1.5"/>
+      <path d="M18 18h29M19 18v29h28M44 23l-16 4v7q0 6-4 10M28 32h17M38 32v12" fill="none" stroke="#ffe8cf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g></g>
+    <text x="130" y="75" fill="#e7b49e" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">DESIGN &amp; DEVELOPMENT</text>
+    <text x="64" y="224" fill="#fff0d6" font-family="Georgia, 'Times New Roman', serif" font-size="84" letter-spacing="-3.7">Cristian Gannaban</text>
+    <path d="M67 254C223 246 381 251 542 243L530 248C360 254 201 254 67 258Z" fill="#bd7b66" opacity=".8"/>
+    <text x="67" y="303" fill="#e7b49e" font-family="Arial, sans-serif" font-size="16" letter-spacing="2.5">TARO / タロ</text>
+    <text x="67" y="342" fill="#d4c2b1" font-family="Arial, sans-serif" font-size="13" letter-spacing="2.1">MANILA, PHILIPPINES</text>
+    <g fill="#dcacba" opacity=".5">
+      <path d="M791 71C785 63 791 59 798 62 798 68 796 72 791 71Z" transform="rotate(20 793 66)"/>
+      <path d="M857 315C849 309 854 303 860 304 864 309 861 313 857 315Z"/>
+      <path d="M926 375C921 369 926 364 932 365 932 371 930 374 926 375Z"/>
+    </g>
+    <rect x=".5" y=".5" width="1279" height="419" rx="17.5" fill="none" stroke="#b78b78" stroke-opacity=".2"/>
+  </g>
+</svg>
