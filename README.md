@@ -1,4 +1,4 @@
-<p align="center"> <img src="./banner.png" alt="Cristian Gannaban — 8-Bit Japanese Arcade Banner" width="100%" /> </p>
+<p align="center"> <img src="./banner.png.jpeg" alt="Cristian Gannaban — 8-Bit Japanese Arcade Banner" width="100%" /> </p>
 
 <p align="center"> <a href="https://crstntaro.github.io/Portfolio" target="_blank"> <img src="https://img.shields.io/badge/crstntaro.github.io-1A1B26?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7" alt="Portfolio" /> </a> <a href="https://github.com/crstntaro" target="_blank"> <img src="https://img.shields.io/badge/GitHub-1A1B26?style=for-the-badge&logo=github&logoColor=C0CAF5" alt="GitHub" /> </a> <a href="mailto:cristian@example.com"> <img src="https://img.shields.io/badge/Email-1A1B26?style=for-the-badge&logo=gmail&logoColor=F7768E" alt="Email" /> </a> </p>
 
