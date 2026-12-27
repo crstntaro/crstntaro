@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="54" viewBox="0 0 500 54" role="img" aria-labelledby="title desc">
+  <title id="title">03 — Skills</title>
+  <desc id="desc">An ink and vermilion section marker with a sakura petal detail.</desc>
+  <rect x=".5" y=".5" width="499" height="53" rx="4" fill="#211c19" stroke="#554039"/>
+  <rect x="11" y="11" width="32" height="32" rx="2" fill="#984d40"/>
+  <rect x="14" y="14" width="26" height="26" rx="1" fill="none" stroke="#fff0d6" stroke-opacity=".4"/>
+  <text x="27" y="32" fill="#fff0d6" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700">03</text>
+  <text x="59" y="36" fill="#fff0d6" font-family="Arial, sans-serif" font-size="27" font-weight="700">Skills</text>
+  <path d="M150 29H442" stroke="#984d40" stroke-opacity=".65"/>
+  <path d="M456 18q15-4 12 6-8 9-12-6Z" fill="#e7a2ae"/>
+  <path d="M474 34q-4-13 6-10 7 7-6 10Z" fill="#e7a2ae" fill-opacity=".45"/>
+</svg>

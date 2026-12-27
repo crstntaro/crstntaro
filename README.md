@@ -8,46 +8,95 @@
 <p align="center"><strong>Freelance Web &amp; Software Developer</strong><br>Manila, Philippines · Taro / タロ</p>
 
 <p align="center">
-  <a href="https://crstntaro.github.io/Portfolio/"><strong>Explore my portfolio ↗</strong></a>
-  &nbsp; · &nbsp;
-  <a href="mailto:cristian.gannaban24@gmail.com">Email</a>
-  &nbsp; · &nbsp;
-  <a href="https://linkedin.com/in/crstntaro">LinkedIn</a>
+  <a href="https://crstntaro.github.io/Portfolio/"><img src="./assets/links/portfolio.svg" width="100" height="33" alt="Portfolio"></a>
+  <a href="https://crstntaro.github.io/Portfolio/#plain-contact"><img src="./assets/links/contact.svg" width="96" height="33" alt="Contact"></a>
+  <a href="https://linkedin.com/in/crstntaro"><img src="./assets/links/linkedin.svg" width="100" height="33" alt="LinkedIn"></a>
 </p>
 
-## About
+## <img src="./assets/sections/about.svg" width="500" alt="About">
 
-I’m **Cristian Gannaban**, also known as **Taro**. I bring a designer’s eye, a developer’s curiosity, and a practical approach to turning ideas into useful software.
+I’m **Cristian Gannaban**, also known as **Taro**. I bring a designer’s eye, a developer’s curiosity, and a practical approach to useful software.
 
-I care about thoughtful interfaces, clear workflows, and the details that make an experience feel effortless. Working with me starts with a direct conversation: bring your idea, and we’ll find a clear direction together.
+Thoughtful interfaces, clear workflows, and care in the details. Bring your idea, and we’ll find a clear direction together.
 
-## Selected work
+## <img src="./assets/sections/work.svg" width="500" alt="Selected work">
 
-### [Nippon Hasha Survey ↗](https://survey.nipponhasha.com/)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Nippon Hasha Survey</strong><br><sub>Client · Customer feedback</sub><br><br>
+      <a href="https://survey.nipponhasha.com/"><img src="./assets/work/nippon.webp" width="100%" alt="Nippon Hasha Survey landing page"></a>
+      <p>Customer feedback with receipt numbers, sign-in, and SQL response storage.</p>
+      <sub>JavaScript · SQL · Authentication</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Where’d It Go?</strong><br><sub>Personal · Expense tracker</sub><br><br>
+      <a href="https://crstntaro.github.io/WD_GO_LazyExpenses/"><img src="./assets/work/whered.webp" width="100%" alt="Where’d It Go? expense tracker welcome screen"></a>
+      <p>Quick expense logging, budgets, spending analytics, and offline use.</p>
+      <sub>Next.js · React · TypeScript · Tailwind CSS</sub>
+    </td>
+  </tr>
+</table>
 
-A restaurant feedback app that starts with a receipt number, connects sign-in, and stores responses in SQL.
+<details>
+  <summary><strong>More work · 9 screen previews</strong></summary>
+  <br>
+  <table>
+    <tr>
+      <td width="50%" valign="top"><strong>CG.dev</strong><br><sub>Personal document studio · Screens only</sub><br><br><a href="./assets/work/cgdev.webp"><img src="./assets/work/cgdev.webp" width="100%" alt="CG.dev editor with fictional quotation data"></a></td>
+      <td width="50%" valign="top"><strong>PrimoDos Garage</strong><br><sub>POS &amp; inventory prototype · Screens only</sub><br><br><a href="./assets/work/primo.webp"><img src="./assets/work/primo.webp" width="100%" alt="PrimoDos Garage dashboard with demonstration inventory"></a></td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top"><strong>Taro — Internship Journal</strong><br><sub>Personal workflow tool · Screens only</sub><br><br><a href="./assets/work/taro.webp"><img src="./assets/work/taro.webp" width="100%" alt="Taro journal showing a demonstration profile and public opportunities"></a></td>
+      <td width="50%" valign="top"><strong>Navitas</strong><br><sub>Client · Company website</sub><br><br><a href="./assets/work/navitas.webp"><img src="./assets/work/navitas.webp" width="100%" alt="Navitas company website"></a></td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top"><strong>BoneAppetite</strong><br><sub>Hackathon · Restaurant discovery</sub><br><br><a href="./assets/work/bone.webp"><img src="./assets/work/bone.webp" width="100%" alt="BoneAppetite restaurant discovery page"></a></td>
+      <td width="50%" valign="top"><strong>Twistara</strong><br><sub>Client · Storefront</sub><br><br><a href="./assets/work/twistara.webp"><img src="./assets/work/twistara.webp" width="100%" alt="Twistara product storefront"></a></td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top"><strong>Bambrella</strong><br><sub>Client · Storefront</sub><br><br><a href="./assets/work/bambrella.webp"><img src="./assets/work/bambrella.webp" width="100%" alt="Bambrella storefront"></a></td>
+      <td width="50%" valign="top"><strong>Pixel Art Board</strong><br><sub>Personal · Shared drawing wall</sub><br><br><a href="./assets/work/pixel.webp"><img src="./assets/work/pixel.webp" width="100%" alt="Pixel Art Board shared drawing wall"></a></td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top"><strong>Wordle Clone</strong><br><sub>Personal · Browser game</sub><br><br><a href="./assets/work/wordle.webp"><img src="./assets/work/wordle.webp" width="100%" alt="Wordle Clone game screen"></a></td>
+      <td width="50%" valign="top"><strong>More context</strong><p>Project roles, walkthroughs, and full screen galleries are in the portfolio.</p></td>
+    </tr>
+  </table>
+  <sub>Personal tools and prototypes use demonstration data.</sub>
+</details>
 
-`JavaScript` · `SQL` · `Authentication`
+<p><a href="https://crstntaro.github.io/Portfolio/#plain-work"><img src="./assets/links/all-projects.svg" width="188" height="36" alt="All projects and previews"></a></p>
 
-### [Where’d It Go? ↗](https://crstntaro.github.io/WD_GO_LazyExpenses/)
+## <img src="./assets/sections/skills.svg" width="500" alt="Skills">
 
-A local-first expense tracker for quick logging, monthly budgets, and clearer spending patterns—with tools to catch up on missed purchases.
+<table>
+  <tr><th align="left">Focus</th><th align="left">Tools I work with</th></tr>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td><img src="./assets/icons/javascript.svg" width="28" height="28" alt="" title="JavaScript"> <img src="./assets/icons/typescript.svg" width="28" height="28" alt="" title="TypeScript"> <img src="./assets/icons/java.svg" width="28" height="28" alt="" title="Java"> <img src="./assets/icons/python.svg" width="28" height="28" alt="" title="Python"> <img src="./assets/icons/r.svg" width="28" height="28" alt="" title="R"><br><sub>JavaScript · TypeScript · Java · Python · R</sub></td>
+  </tr>
+  <tr>
+    <td><strong>Web interfaces</strong></td>
+    <td><img src="./assets/icons/html5.svg" width="28" height="28" alt="" title="HTML"> <img src="./assets/icons/css3.svg" width="28" height="28" alt="" title="CSS"> <img src="./assets/icons/react.svg" width="28" height="28" alt="" title="React"> <img src="./assets/icons/nextjs.svg" width="28" height="28" alt="" title="Next.js"> <img src="./assets/icons/tailwindcss.svg" width="28" height="28" alt="" title="Tailwind CSS"><br><sub>HTML · CSS · React · Next.js · Tailwind CSS</sub></td>
+  </tr>
+  <tr>
+    <td><strong>Data &amp; APIs</strong></td>
+    <td><img src="./assets/icons/sql.svg" width="28" height="28" alt="" title="SQL"><br><sub>SQL · REST APIs</sub></td>
+  </tr>
+  <tr>
+    <td><strong>Cloud &amp; delivery</strong></td>
+    <td><img src="./assets/icons/git.svg" width="28" height="28" alt="" title="Git"><br><sub>Git · AWS S3, RDS, DynamoDB · Cloudways</sub></td>
+  </tr>
+</table>
 
-`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `PWA`
+## <img src="./assets/sections/contact.svg" width="500" alt="Contact">
 
-[See more projects, screen previews, and case studies →](https://crstntaro.github.io/Portfolio/#plain-work)
+For project inquiries or development opportunities, send me a message through the portfolio.
 
-## Toolkit
+<p><a href="https://crstntaro.github.io/Portfolio/#plain-contact"><img src="./assets/links/contact.svg" width="104" height="36" alt="Contact me"></a></p>
 
-| Area | Tools I work with |
-| --- | --- |
-| Interfaces | HTML, CSS, JavaScript, TypeScript, React, Next.js |
-| Application logic & data | Java, SQL, REST APIs, Python, R |
-| Cloud & delivery | AWS S3, RDS, DynamoDB, Cloudways, Git |
-
-Let’s talk
-
-Have a project in mind or a development opportunity to share? [Send me a message](https://crstntaro.github.io/Portfolio/#plain-contact), or reach me at **[cristian.gannaban24@gmail.com](mailto:cristian.gannaban24@gmail.com)**.
+`cristian.gannaban24@gmail.com`
 
 ---
 
