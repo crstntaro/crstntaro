@@ -72,39 +72,28 @@ Thoughtful interfaces, clear workflows, and care in the details. Bring your idea
 
 ### <img src="./assets/sections/skills.svg" width="100%" align="middle" alt="Skills">
 
-<table align="left" width="49%">
-  <tr><th align="left" width="100%">Technical skills<br><sub>Tools I use to turn ideas into thoughtful interfaces, dependable data flows, and useful software.</sub></th></tr>
+<table>
   <tr>
-    <td><strong>Languages</strong><br><img src="./assets/icons/javascript.svg" width="28" height="28" alt="" title="JavaScript"> <img src="./assets/icons/typescript.svg" width="28" height="28" alt="" title="TypeScript"> <img src="./assets/icons/java.svg" width="28" height="28" alt="" title="Java"> <img src="./assets/icons/python.svg" width="28" height="28" alt="" title="Python"> <img src="./assets/icons/r.svg" width="28" height="28" alt="" title="R"><br><sub>JavaScript · TypeScript · Java · Python · R</sub></td>
+    <th width="50%" align="left">Technical skills<br><sub>Tools I use to turn ideas into thoughtful interfaces, dependable data flows, and useful software.</sub></th>
+    <th width="50%" align="left">Beyond the code<br><sub>How I work with people, shape ideas, and keep a project moving from the first conversation onward.</sub></th>
   </tr>
   <tr>
-    <td><strong>Web interfaces</strong><br><img src="./assets/icons/html5.svg" width="28" height="28" alt="" title="HTML"> <img src="./assets/icons/css3.svg" width="28" height="28" alt="" title="CSS"> <img src="./assets/icons/react.svg" width="28" height="28" alt="" title="React"> <img src="./assets/icons/nextjs.svg" width="28" height="28" alt="" title="Next.js"> <img src="./assets/icons/tailwindcss.svg" width="28" height="28" alt="" title="Tailwind CSS"><br><sub>HTML · CSS · React · Next.js · Tailwind CSS</sub></td>
+    <td width="50%" valign="top"><strong>Languages</strong><br><img src="./assets/icons/javascript.svg" width="28" height="28" alt="" title="JavaScript"> <img src="./assets/icons/typescript.svg" width="28" height="28" alt="" title="TypeScript"> <img src="./assets/icons/java.svg" width="28" height="28" alt="" title="Java"> <img src="./assets/icons/python.svg" width="28" height="28" alt="" title="Python"> <img src="./assets/icons/r.svg" width="28" height="28" alt="" title="R"><br><sub>JavaScript · TypeScript · Java · Python · R</sub></td>
+    <td width="50%" valign="top"><strong>Clear updates</strong><br>Clear plans, useful questions, and keeping you in the loop from day one.</td>
   </tr>
   <tr>
-    <td><strong>Data &amp; APIs</strong><br><img src="./assets/icons/sql.svg" width="28" height="28" alt="" title="SQL"><br><sub>SQL · REST APIs</sub></td>
+    <td valign="top"><strong>Web interfaces</strong><br><img src="./assets/icons/html5.svg" width="28" height="28" alt="" title="HTML"> <img src="./assets/icons/css3.svg" width="28" height="28" alt="" title="CSS"> <img src="./assets/icons/react.svg" width="28" height="28" alt="" title="React"> <img src="./assets/icons/nextjs.svg" width="28" height="28" alt="" title="Next.js"> <img src="./assets/icons/tailwindcss.svg" width="28" height="28" alt="" title="Tailwind CSS"><br><sub>HTML · CSS · React · Next.js · Tailwind CSS</sub></td>
+    <td valign="top"><strong>UI thinking</strong><br>Turning ideas into clear interfaces that reflect the people and brand behind them.</td>
   </tr>
   <tr>
-    <td><strong>Cloud &amp; delivery</strong><br><img src="./assets/icons/git.svg" width="28" height="28" alt="" title="Git"><br><sub>Git · AWS S3, RDS, DynamoDB · Cloudways</sub></td>
-  </tr>
-</table>
-
-<table align="right" width="49%">
-  <tr><th align="left" width="100%">Beyond the code<br><sub>How I work with people, shape ideas, and keep a project moving from the first conversation onward.</sub></th></tr>
-  <tr>
-    <td><strong>Clear updates</strong><br>Clear plans, useful questions, and keeping you in the loop from day one.</td>
+    <td valign="top"><strong>Data &amp; APIs</strong><br><img src="./assets/icons/sql.svg" width="28" height="28" alt="" title="SQL"><br><sub>SQL · REST APIs</sub></td>
+    <td valign="top"><strong>Teamwork</strong><br>Easy to work with, open to feedback, and focused on keeping things moving.</td>
   </tr>
   <tr>
-    <td><strong>UI thinking</strong><br>Turning ideas into clear interfaces that reflect the people and brand behind them.</td>
-  </tr>
-  <tr>
-    <td><strong>Teamwork</strong><br>Easy to work with, open to feedback, and focused on keeping things moving.</td>
-  </tr>
-  <tr>
-    <td><strong>Ownership</strong><br>Care for the details, follow through on the plan, and stay involved after launch.</td>
+    <td valign="top"><strong>Cloud &amp; delivery</strong><br><img src="./assets/icons/git.svg" width="28" height="28" alt="" title="Git"><br><sub>Git · AWS S3, RDS, DynamoDB · Cloudways</sub></td>
+    <td valign="top"><strong>Ownership</strong><br>Care for the details, follow through on the plan, and stay involved after launch.</td>
   </tr>
 </table>
-
-<br clear="all">
 
 ### <img src="./assets/sections/contact.svg" width="100%" align="middle" alt="Contact">
 
