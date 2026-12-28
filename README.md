@@ -1,4 +1,4 @@
-<a href="https://crstntaro.github.io/Portfolio/">
+<a href="https://crstntaro.dev/">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/profile-banner-mobile.svg">
     <img src="./assets/profile-banner.svg" width="100%" alt="Cristian Gannaban — an ink sky, red moon, and cherry blossoms">
@@ -8,18 +8,18 @@
 <p align="center"><strong>Freelance Web &amp; Software Developer</strong><br>Manila, Philippines · Taro / タロ</p>
 
 <p align="center">
-  <a href="https://crstntaro.github.io/Portfolio/"><img src="./assets/links/portfolio.svg" width="100" height="33" alt="Portfolio"></a>
-  <a href="https://crstntaro.github.io/Portfolio/#plain-contact"><img src="./assets/links/contact.svg" width="96" height="33" alt="Contact"></a>
+  <a href="https://crstntaro.dev/"><img src="./assets/links/portfolio.svg" width="100" height="33" alt="Portfolio"></a>
+  <a href="https://crstntaro.dev/#plain-contact"><img src="./assets/links/contact.svg" width="96" height="33" alt="Contact"></a>
   <a href="https://linkedin.com/in/crstntaro"><img src="./assets/links/linkedin.svg" width="100" height="33" alt="LinkedIn"></a>
 </p>
 
-## <img src="./assets/sections/about.svg" width="500" alt="About">
+### <img src="./assets/sections/about.svg" width="500" align="middle" alt="About">
 
 I’m **Cristian Gannaban**, also known as **Taro**. I bring a designer’s eye, a developer’s curiosity, and a practical approach to useful software.
 
 Thoughtful interfaces, clear workflows, and care in the details. Bring your idea, and we’ll find a clear direction together.
 
-## <img src="./assets/sections/work.svg" width="500" alt="Selected work">
+### <img src="./assets/sections/work.svg" width="500" align="middle" alt="Selected work">
 
 <table>
   <tr>
@@ -66,9 +66,9 @@ Thoughtful interfaces, clear workflows, and care in the details. Bring your idea
   <sub>Personal tools and prototypes use demonstration data.</sub>
 </details>
 
-<p><a href="https://crstntaro.github.io/Portfolio/#plain-work"><img src="./assets/links/all-projects.svg" width="188" height="36" alt="All projects and previews"></a></p>
+<p><a href="https://crstntaro.dev/#plain-work"><img src="./assets/links/all-projects.svg" width="188" height="36" alt="All projects and previews"></a></p>
 
-## <img src="./assets/sections/skills.svg" width="500" alt="Skills">
+### <img src="./assets/sections/skills.svg" width="500" align="middle" alt="Skills">
 
 <table>
   <tr><th align="left">Focus</th><th align="left">Tools I work with</th></tr>
@@ -90,11 +90,11 @@ Thoughtful interfaces, clear workflows, and care in the details. Bring your idea
   </tr>
 </table>
 
-## <img src="./assets/sections/contact.svg" width="500" alt="Contact">
+### <img src="./assets/sections/contact.svg" width="500" align="middle" alt="Contact">
 
 For project inquiries or development opportunities, send me a message through the portfolio.
 
-<p><a href="https://crstntaro.github.io/Portfolio/#plain-contact"><img src="./assets/links/contact.svg" width="104" height="36" alt="Contact me"></a></p>
+<p><a href="https://crstntaro.dev/#plain-contact"><img src="./assets/links/contact.svg" width="104" height="36" alt="Contact me"></a></p>
 
 `cristian.gannaban24@gmail.com`
 
