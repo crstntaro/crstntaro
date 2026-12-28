@@ -1,7 +1,9 @@
 <a href="https://crstntaro.dev/">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/profile-banner-mobile.svg">
-    <img src="./assets/profile-banner.svg" width="100%" alt="Cristian Gannaban — an ink sky, red moon, and cherry blossoms">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/profile-banner-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner.svg">
+    <source media="(max-width: 600px)" srcset="./assets/profile-banner-mobile.gif">
+    <img src="./assets/profile-banner.gif" width="100%" alt="Cristian Gannaban — an ink sky, red moon, and gently falling cherry blossoms">
   </picture>
 </a>
 
@@ -13,13 +15,13 @@
   <a href="https://linkedin.com/in/crstntaro"><img src="./assets/links/linkedin.svg" width="100" height="33" alt="LinkedIn"></a>
 </p>
 
-### <img src="./assets/sections/about.svg" width="500" align="middle" alt="About">
+### <img src="./assets/sections/about.svg" width="100%" align="middle" alt="About">
 
 I’m **Cristian Gannaban**, also known as **Taro**. I bring a designer’s eye, a developer’s curiosity, and a practical approach to useful software.
 
 Thoughtful interfaces, clear workflows, and care in the details. Bring your idea, and we’ll find a clear direction together.
 
-### <img src="./assets/sections/work.svg" width="500" align="middle" alt="Selected work">
+### <img src="./assets/sections/work.svg" width="100%" align="middle" alt="Selected work">
 
 <table>
   <tr>
@@ -68,29 +70,43 @@ Thoughtful interfaces, clear workflows, and care in the details. Bring your idea
 
 <p><a href="https://crstntaro.dev/#plain-work"><img src="./assets/links/all-projects.svg" width="188" height="36" alt="All projects and previews"></a></p>
 
-### <img src="./assets/sections/skills.svg" width="500" align="middle" alt="Skills">
+### <img src="./assets/sections/skills.svg" width="100%" align="middle" alt="Skills">
 
-<table>
-  <tr><th align="left">Focus</th><th align="left">Tools I work with</th></tr>
+<table align="left" width="49%">
+  <tr><th align="left" width="100%">Technical skills<br><sub>Tools I use to turn ideas into thoughtful interfaces, dependable data flows, and useful software.</sub></th></tr>
   <tr>
-    <td><strong>Languages</strong></td>
-    <td><img src="./assets/icons/javascript.svg" width="28" height="28" alt="" title="JavaScript"> <img src="./assets/icons/typescript.svg" width="28" height="28" alt="" title="TypeScript"> <img src="./assets/icons/java.svg" width="28" height="28" alt="" title="Java"> <img src="./assets/icons/python.svg" width="28" height="28" alt="" title="Python"> <img src="./assets/icons/r.svg" width="28" height="28" alt="" title="R"><br><sub>JavaScript · TypeScript · Java · Python · R</sub></td>
+    <td><strong>Languages</strong><br><img src="./assets/icons/javascript.svg" width="28" height="28" alt="" title="JavaScript"> <img src="./assets/icons/typescript.svg" width="28" height="28" alt="" title="TypeScript"> <img src="./assets/icons/java.svg" width="28" height="28" alt="" title="Java"> <img src="./assets/icons/python.svg" width="28" height="28" alt="" title="Python"> <img src="./assets/icons/r.svg" width="28" height="28" alt="" title="R"><br><sub>JavaScript · TypeScript · Java · Python · R</sub></td>
   </tr>
   <tr>
-    <td><strong>Web interfaces</strong></td>
-    <td><img src="./assets/icons/html5.svg" width="28" height="28" alt="" title="HTML"> <img src="./assets/icons/css3.svg" width="28" height="28" alt="" title="CSS"> <img src="./assets/icons/react.svg" width="28" height="28" alt="" title="React"> <img src="./assets/icons/nextjs.svg" width="28" height="28" alt="" title="Next.js"> <img src="./assets/icons/tailwindcss.svg" width="28" height="28" alt="" title="Tailwind CSS"><br><sub>HTML · CSS · React · Next.js · Tailwind CSS</sub></td>
+    <td><strong>Web interfaces</strong><br><img src="./assets/icons/html5.svg" width="28" height="28" alt="" title="HTML"> <img src="./assets/icons/css3.svg" width="28" height="28" alt="" title="CSS"> <img src="./assets/icons/react.svg" width="28" height="28" alt="" title="React"> <img src="./assets/icons/nextjs.svg" width="28" height="28" alt="" title="Next.js"> <img src="./assets/icons/tailwindcss.svg" width="28" height="28" alt="" title="Tailwind CSS"><br><sub>HTML · CSS · React · Next.js · Tailwind CSS</sub></td>
   </tr>
   <tr>
-    <td><strong>Data &amp; APIs</strong></td>
-    <td><img src="./assets/icons/sql.svg" width="28" height="28" alt="" title="SQL"><br><sub>SQL · REST APIs</sub></td>
+    <td><strong>Data &amp; APIs</strong><br><img src="./assets/icons/sql.svg" width="28" height="28" alt="" title="SQL"><br><sub>SQL · REST APIs</sub></td>
   </tr>
   <tr>
-    <td><strong>Cloud &amp; delivery</strong></td>
-    <td><img src="./assets/icons/git.svg" width="28" height="28" alt="" title="Git"><br><sub>Git · AWS S3, RDS, DynamoDB · Cloudways</sub></td>
+    <td><strong>Cloud &amp; delivery</strong><br><img src="./assets/icons/git.svg" width="28" height="28" alt="" title="Git"><br><sub>Git · AWS S3, RDS, DynamoDB · Cloudways</sub></td>
   </tr>
 </table>
 
-### <img src="./assets/sections/contact.svg" width="500" align="middle" alt="Contact">
+<table align="right" width="49%">
+  <tr><th align="left" width="100%">Beyond the code<br><sub>How I work with people, shape ideas, and keep a project moving from the first conversation onward.</sub></th></tr>
+  <tr>
+    <td><strong>Clear updates</strong><br>Clear plans, useful questions, and keeping you in the loop from day one.</td>
+  </tr>
+  <tr>
+    <td><strong>UI thinking</strong><br>Turning ideas into clear interfaces that reflect the people and brand behind them.</td>
+  </tr>
+  <tr>
+    <td><strong>Teamwork</strong><br>Easy to work with, open to feedback, and focused on keeping things moving.</td>
+  </tr>
+  <tr>
+    <td><strong>Ownership</strong><br>Care for the details, follow through on the plan, and stay involved after launch.</td>
+  </tr>
+</table>
+
+<br clear="all">
+
+### <img src="./assets/sections/contact.svg" width="100%" align="middle" alt="Contact">
 
 For project inquiries or development opportunities, send me a message through the portfolio.
 
