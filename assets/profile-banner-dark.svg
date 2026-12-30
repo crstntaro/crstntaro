@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc"><title id="title">Cristian Gannaban — an open canvas</title><desc id="desc">Ink paper, expressive serif lettering, a vermilion moon, a craftsman seal, and sakura. The same world as crstntaro.dev.</desc>
+  <defs>
+    <clipPath id="banner-frame"><rect width="1280" height="420" rx="18"/></clipPath>
+    <linearGradient id="ink" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#211c19"/><stop offset=".52" stop-color="#171419"/><stop offset="1" stop-color="#322029"/></linearGradient>
+    <radialGradient id="moonlight"><stop stop-color="#9c4657" stop-opacity=".27"/><stop offset="1" stop-color="#9c4657" stop-opacity="0"/></radialGradient>
+    <g id="flower"><g transform="rotate(0)"><path d="M0-2C-8-5-9-13-3-14L0-11 3-14C9-13 8-5 0-2Z"/></g><g transform="rotate(72)"><path d="M0-2C-8-5-9-13-3-14L0-11 3-14C9-13 8-5 0-2Z"/></g><g transform="rotate(144)"><path d="M0-2C-8-5-9-13-3-14L0-11 3-14C9-13 8-5 0-2Z"/></g><g transform="rotate(216)"><path d="M0-2C-8-5-9-13-3-14L0-11 3-14C9-13 8-5 0-2Z"/></g><g transform="rotate(288)"><path d="M0-2C-8-5-9-13-3-14L0-11 3-14C9-13 8-5 0-2Z"/></g><circle r="2.3" fill="#a65e76"/><g fill="#f4d9bd"><circle cx="-3" cy="-3" r=".65"/><circle cx="3" cy="-2" r=".65"/><circle cx="2" cy="3" r=".65"/><circle cx="-2.5" cy="3" r=".65"/><circle cy="-4" r=".65"/></g></g>
+    <g id="cluster"><use href="#flower" transform="translate(-21 -7) scale(.88) rotate(-17)"/><use href="#flower" transform="translate(-4 -17) scale(1.04) rotate(12)"/><use href="#flower" transform="translate(16 -9) scale(.95) rotate(-25)"/><use href="#flower" transform="translate(28 10) scale(.75) rotate(20)"/><use href="#flower" transform="translate(6 12) scale(1.08) rotate(-6)"/><use href="#flower" transform="translate(-16 16) scale(.86) rotate(28)"/><use href="#flower" transform="translate(-1 1) scale(.72) rotate(8)"/></g>
+    <g id="sakura-scene">
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1280 456C1255 364 1199 289 1133 226 1093 189 1050 143 983 113" stroke="#533a38" stroke-width="36"/>
+        <path d="M1258 418C1231 338 1190 284 1130 225 1090 186 1049 147 986 117" stroke="#826058" stroke-width="4" opacity=".6"/>
+        <path d="M1214 321C1150 290 1091 245 1022 240 977 236 952 207 920 188" stroke="#533a38" stroke-width="15"/>
+        <path d="M1131 228C1174 169 1196 109 1268 61" stroke="#533a38" stroke-width="17"/>
+        <path d="M1106 199C1102 134 1089 79 1045 45" stroke="#533a38" stroke-width="12"/>
+        <path d="M1169 170C1207 170 1249 186 1294 214M1198 119C1200 82 1219 55 1243 26M1087 106C1119 89 1142 64 1153 32M1049 147C1012 166 995 179 962 180M1065 158C1030 130 1013 102 1008 77" stroke="#533a38" stroke-width="6"/>
+      </g>
+      <use href="#cluster" transform="translate(1050 50) rotate(-14) scale(0.9)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1110 39) rotate(-7) scale(1.05)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1172 57) rotate(0) scale(1.1)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1238 45) rotate(7) scale(1.15)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1289 63) rotate(14) scale(1.15)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1005 91) rotate(-14) scale(0.75)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1078 97) rotate(-7) scale(1.1)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1150 108) rotate(0) scale(1.05)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1223 108) rotate(7) scale(1.15)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1280 129) rotate(14) scale(1.15)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(970 137) rotate(-14) scale(0.6)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1030 153) rotate(-7) scale(0.85)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1105 158) rotate(0) scale(1.12)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1175 167) rotate(7) scale(1.05)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1244 185) rotate(14) scale(1.15)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1296 200) rotate(-14) scale(1.15)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1023 211) rotate(-7) scale(0.7)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1090 220) rotate(0) scale(0.9)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1150 229) rotate(7) scale(0.9)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1220 254) rotate(14) scale(1.03)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1280 274) rotate(-14) scale(1.1)" fill="#cf92a7"/>
+      <use href="#cluster" transform="translate(1100 274) rotate(-7) scale(0.6)" fill="#f1cad0"/>
+      <use href="#cluster" transform="translate(1183 297) rotate(0) scale(0.75)" fill="#e8b7c2"/>
+      <use href="#cluster" transform="translate(1250 320) rotate(7) scale(0.6)" fill="#cf92a7"/>
+    </g>
+  </defs>
+
+<rect width="100%" height="100%" fill="#1d211e"/>
+<path d="M680 450 Q850 240 1200 80" fill="none" stroke="#e39480" opacity=".22" stroke-width="2" stroke-dasharray="2 10"/>
+<circle cx="1115" cy="138" r="109" fill="#b54032" opacity=".75"/>
+<g transform="translate(130 45) scale(.92)" opacity=".8"><use href="#sakura-scene"/></g>
+<text x="64" y="49" fill="#e39480" font-family="Arial,sans-serif" font-size="12" letter-spacing="2.4">DESIGN &amp; DEVELOPMENT / 設計と開発</text>
+<text x="60" y="182" fill="#f2ead8" font-family="Georgia,serif" font-size="105" letter-spacing="-5">Cristian</text>
+<text x="73" y="281" fill="#f2ead8" font-family="Georgia,serif" font-size="105" letter-spacing="-5">Gannaban</text>
+<text x="64" y="329" fill="#f2ead8" font-family="Arial,sans-serif" font-size="16">Freelance Web &amp; Software Developer</text>
+<text x="64" y="366" fill="#bab9a9" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.6">MANILA, PHILIPPINES · TARO / タロ</text>
+<g transform="translate(1185 327) rotate(-8)"><rect width="49" height="49" fill="#ac382b"/><rect x="3" y="3" width="43" height="43" fill="none" stroke="#eeeadd" stroke-opacity=".6"/><path d="M12 11h27M12 11v28h27M35 17l-14 3v8q0 6-4 8M21 27h17M30 27v10" fill="none" stroke="#fff0dc" stroke-width="2.8"/></g>
+<text x="1252" y="401" fill="#e39480" text-anchor="end" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">CRSTNTARO.DEV ↗</text>
+</svg>

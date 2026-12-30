@@ -1,9 +1,13 @@
 <a href="https://crstntaro.dev/">
   <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile-banner-mobile-dark.svg">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg">
     <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/profile-banner-mobile.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner.svg">
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/profile-banner-mobile-dark.gif">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.gif">
     <source media="(max-width: 600px)" srcset="./assets/profile-banner-mobile.gif">
-    <img src="./assets/profile-banner.gif" width="100%" alt="Cristian Gannaban — an ink sky, red moon, and gently falling cherry blossoms">
+    <img src="./assets/profile-banner.gif" width="100%" alt="Cristian Gannaban — cream and ink, a red moon, and gently falling cherry blossoms">
   </picture>
 </a>
 
@@ -11,7 +15,7 @@
 
 <p align="center">
   <a href="https://crstntaro.dev/"><img src="./assets/links/portfolio.svg" width="100" height="33" alt="Portfolio"></a>
-  <a href="https://crstntaro.dev/#plain-contact"><img src="./assets/links/contact.svg" width="96" height="33" alt="Contact"></a>
+  <a href="https://crstntaro.dev/#contact"><img src="./assets/links/contact.svg" width="96" height="33" alt="Contact"></a>
   <a href="https://linkedin.com/in/crstntaro"><img src="./assets/links/linkedin.svg" width="100" height="33" alt="LinkedIn"></a>
 </p>
 
@@ -20,6 +24,9 @@
 I’m **Cristian Gannaban**, also known as **Taro**. I bring a designer’s eye, a developer’s curiosity, and a practical approach to useful software.
 
 Thoughtful interfaces, clear workflows, and care in the details. Bring your idea, and we’ll find a clear direction together.
+
+**An open canvas of ideas and work.** Explore the portfolio through a moving landscape of projects, people, and practice — with a red moon, growing sakura, and day and night views.
+
 
 ### <img src="./assets/sections/work.svg" width="100%" align="middle" alt="Selected work">
 
@@ -33,7 +40,7 @@ Thoughtful interfaces, clear workflows, and care in the details. Bring your idea
     </td>
     <td width="50%" valign="top">
       <strong>Where’d It Go?</strong><br><sub>Personal · Expense tracker</sub><br><br>
-      <a href="https://crstntaro.github.io/WD_GO_LazyExpenses/"><img src="./assets/work/whered.webp" width="100%" alt="Where’d It Go? expense tracker welcome screen"></a>
+      <a href="https://crstntaro.github.io/WD_GO_LazyExpenses/"><img src="./assets/work/whered.webp" width="100%" alt="Where’d It Go? spending dashboard with fictional demonstration expenses"></a>
       <p>Quick expense logging, budgets, spending analytics, and offline use.</p>
       <sub>Next.js · React · TypeScript · Tailwind CSS</sub>
     </td>
@@ -68,7 +75,7 @@ Thoughtful interfaces, clear workflows, and care in the details. Bring your idea
   <sub>Personal tools and prototypes use demonstration data.</sub>
 </details>
 
-<p><a href="https://crstntaro.dev/#plain-work"><img src="./assets/links/all-projects.svg" width="188" height="36" alt="All projects and previews"></a></p>
+<p><a href="https://crstntaro.dev/#nippon"><img src="./assets/links/all-projects.svg" width="188" height="36" alt="All projects and previews"></a></p>
 
 ### <img src="./assets/sections/skills.svg" width="100%" align="middle" alt="Skills">
 
@@ -99,7 +106,7 @@ Thoughtful interfaces, clear workflows, and care in the details. Bring your idea
 
 For project inquiries or development opportunities, send me a message through the portfolio.
 
-<p><a href="https://crstntaro.dev/#plain-contact"><img src="./assets/links/contact.svg" width="104" height="36" alt="Contact me"></a></p>
+<p><a href="https://crstntaro.dev/#contact"><img src="./assets/links/contact.svg" width="104" height="36" alt="Contact me"></a></p>
 
 `cristian.gannaban24@gmail.com`
 
